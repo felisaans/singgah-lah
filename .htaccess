@@ -1,0 +1,13 @@
+# InfinityFree: htdocs adalah akar web dan tidak bisa diubah, jadi semua permintaan diarahkan ke public/.
+# Berkas ini harus < 10 kB. Letakkan di htdocs (akar proyek), bukan di public/.
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Tutup akses langsung ke berkas dan folder sensitif.
+    RewriteRule ^(\.env|\.git|artisan|composer\.json|composer\.lock|phpunit\.xml|AGENTS\.md|CLAUDE\.md|README\.md)(/|$) - [F,L,NC]
+    RewriteRule ^(app|bootstrap|config|database|docs|resources|routes|storage|tests|vendor)(/|$) - [F,L,NC]
+
+    # Semua permintaan lain ke public/.
+    RewriteCond %{REQUEST_URI} !^/public/
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
