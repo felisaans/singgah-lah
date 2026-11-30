@@ -1,0 +1,4 @@
+# Foto ulasan: tidak boleh ada eksekusi skrip.
+<FilesMatch "\.(php|phtml|phar|pl|py|cgi|sh|html?)$">
+    Require all denied
+</FilesMatch>
