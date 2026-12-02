@@ -1,12 +1,7 @@
 @extends('layouts.app')
 
-@section('title')
-Singgah Lah · Sumatera Utara
-@endsection
-
-@section('description')
-Roadbook rasa dan cerita Sumatera Utara. A roadbook of stories, places & flavors from North Sumatra.
-@endsection
+@section('title', 'Singgah Lah · Sumatera Utara')
+@section('description', 'Roadbook rasa dan cerita Sumatera Utara. A roadbook of stories, places & flavors from North Sumatra.')
 
 @section('body_attrs')
 @endsection
