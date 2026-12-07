@@ -62,5 +62,11 @@ Ganti foto dengan MENIMPA file bernama sama di `public/img/` (format .jpg, disar
 | Toba | Saksang | `public/img/toba-saksang.jpg` |
 | Toba | Ombus-ombus & lapet | `public/img/toba-ombus-ombus-lapet.jpg` |
 | Toba | Mie gomak | `public/img/toba-mie-gomak.jpg` |
+| Toba | Rumah Bolon dan Gorga (adat dan budaya) | `public/img/toba-rumah-bolon-gorga.jpg` |
+| Toba | Tor-tor dan Gondang (adat dan budaya) | `public/img/toba-tortor-gondang.jpg` |
+| Toba | Sigale-gale (adat dan budaya) | `public/img/toba-sigale-gale.jpg` |
+| Toba | Mangebang Solu Bolon (adat dan budaya) | `public/img/toba-solu-bolon.jpg` |
+| Toba | Mardoton (adat dan budaya) | `public/img/toba-mardoton.jpg` |
+| Toba | Mangalahat Horbo (adat dan budaya) | `public/img/toba-mangalahat-horbo.jpg` |
 
 Slot Karo, Toba (peta, proses ulos), foto lokasi Nias, dan seluruh slot Medan (menu dan tiga tiket lokasi) sudah terisi.
